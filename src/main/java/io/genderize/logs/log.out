@@ -1,0 +1,63 @@
+2025-08-10 01:08:466 INFO  HomePage :31 - Enter name as : Michael
+2025-08-10 01:08:747 INFO  HomePage :42 - Click on search button
+2025-08-10 01:08:100 INFO  HomePage :54 - get text of result  : Michael is male with 100% certainty
+2025-08-10 01:08:275 INFO  HomePage :31 - Enter name as : Sarah
+2025-08-10 01:08:522 INFO  HomePage :42 - Click on search button
+2025-08-10 01:08:874 INFO  HomePage :54 - get text of result  : Sarah is female with 99% certainty
+2025-08-10 01:08:705 INFO  HomePage :31 - Enter name as : John
+2025-08-10 01:08:963 INFO  HomePage :42 - Click on search button
+2025-08-10 01:08:263 INFO  HomePage :54 - get text of result  : John is male with 100% certainty
+2025-08-10 01:08:130 INFO  HomePage :31 - Enter name as : Michael
+2025-08-10 01:08:406 INFO  HomePage :42 - Click on search button
+2025-08-10 01:08:705 INFO  HomePage :54 - get text of result  : Michael is male with 100% certainty
+2025-08-10 01:08:609 INFO  HomePage :31 - Enter name as : Sarah
+2025-08-10 01:08:897 INFO  HomePage :42 - Click on search button
+2025-08-10 01:08:185 INFO  HomePage :54 - get text of result  : Sarah is female with 99% certainty
+2025-08-10 01:08:245 INFO  HomePage :31 - Enter name as : John
+2025-08-10 01:08:516 INFO  HomePage :42 - Click on search button
+2025-08-10 01:08:954 INFO  HomePage :54 - get text of result  : John is male with 100% certainty
+2025-08-10 01:08:406 INFO  HomePage :31 - Enter name as : Michael
+2025-08-10 01:08:704 INFO  HomePage :42 - Click on search button
+2025-08-10 01:08:47 INFO  HomePage :54 - get text of result  : Michael is male with 100% certainty
+2025-08-10 01:08:610 INFO  HomePage :31 - Enter name as : Sarah
+2025-08-10 01:08:930 INFO  HomePage :42 - Click on search button
+2025-08-10 01:08:166 INFO  HomePage :54 - get text of result  : Sarah is female with 99% certainty
+2025-08-10 01:08:20 INFO  HomePage :31 - Enter name as : John
+2025-08-10 01:08:258 INFO  HomePage :42 - Click on search button
+2025-08-10 01:08:553 INFO  HomePage :54 - get text of result  : John is male with 100% certainty
+2025-08-11 01:08:997 INFO  HomePage :31 - Enter name as : Michael
+2025-08-11 01:08:295 INFO  HomePage :42 - Click on search button
+2025-08-11 01:08:591 INFO  HomePage :54 - get text of result  : Michael is male with 100% certainty
+2025-08-11 01:08:467 INFO  HomePage :31 - Enter name as : Sarah
+2025-08-11 01:08:753 INFO  HomePage :42 - Click on search button
+2025-08-11 01:08:22 INFO  HomePage :54 - get text of result  : Sarah is female with 99% certainty
+2025-08-11 01:08:69 INFO  HomePage :31 - Enter name as : John
+2025-08-11 01:08:397 INFO  HomePage :42 - Click on search button
+2025-08-11 01:08:810 INFO  HomePage :54 - get text of result  : John is male with 100% certainty
+2025-08-11 11:08:665 INFO  HomePage :31 - Enter name as : Michael
+2025-08-11 11:08:876 INFO  HomePage :42 - Click on search button
+2025-08-11 11:08:15 INFO  HomePage :54 - get text of result  : Michael is male with 100% certainty
+2025-08-11 11:08:745 INFO  HomePage :31 - Enter name as : Sarah
+2025-08-11 11:08:914 INFO  HomePage :42 - Click on search button
+2025-08-11 11:08:36 INFO  HomePage :54 - get text of result  : Sarah is female with 99% certainty
+2025-08-11 11:08:528 INFO  HomePage :31 - Enter name as : John
+2025-08-11 11:08:657 INFO  HomePage :42 - Click on search button
+2025-08-11 11:08:759 INFO  HomePage :54 - get text of result  : John is male with 100% certainty
+2025-08-11 12:08:576 INFO  HomePage :31 - Enter name as : Michael
+2025-08-11 12:08:914 INFO  HomePage :42 - Click on search button
+2025-08-11 12:08:400 INFO  HomePage :54 - get text of result  : Michael is male with 100% certainty
+2025-08-11 12:08:402 INFO  HomePage :31 - Enter name as : Sarah
+2025-08-11 12:08:713 INFO  HomePage :42 - Click on search button
+2025-08-11 12:08:934 INFO  HomePage :54 - get text of result  : Sarah is female with 99% certainty
+2025-08-11 12:08:614 INFO  HomePage :31 - Enter name as : John
+2025-08-11 12:08:910 INFO  HomePage :42 - Click on search button
+2025-08-11 12:08:189 INFO  HomePage :54 - get text of result  : John is male with 100% certainty
+2025-08-11 12:08:559 INFO  HomePage :31 - Enter name as : Michael
+2025-08-11 12:08:805 INFO  HomePage :42 - Click on search button
+2025-08-11 12:08:935 INFO  HomePage :54 - get text of result  : Michael is male with 100% certainty
+2025-08-11 12:08:663 INFO  HomePage :31 - Enter name as : Sarah
+2025-08-11 12:08:797 INFO  HomePage :42 - Click on search button
+2025-08-11 12:08:890 INFO  HomePage :54 - get text of result  : Sarah is female with 99% certainty
+2025-08-11 12:08:329 INFO  HomePage :31 - Enter name as : John
+2025-08-11 12:08:461 INFO  HomePage :42 - Click on search button
+2025-08-11 12:08:587 INFO  HomePage :54 - get text of result  : John is male with 100% certainty
